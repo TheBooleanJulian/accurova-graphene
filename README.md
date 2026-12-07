@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Accurova Graphene: Accurova Graphene: a browser-based, layer-based graphic editor that composes marketing designs from authentic, unmodified assets" width="100%"></p>
+
 # Accurova Graphene
 
 A browser-based, layer-based graphic editor for marketing graphics built from **real, supplied assets**. Logos and photographs are placed, cropped, masked and layered exactly as uploaded, never redrawn, and exported at high resolution from the original files.
@@ -93,3 +95,12 @@ Phase 1 needs no environment variables. `.env.example` reserves the server-side 
 ## Licences
 
 Bundled fonts are under the SIL Open Font License (`src/assets/fonts/licenses/`). Icons are from Lucide (ISC, `src/icons/LUCIDE-LICENSE.txt`).
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
