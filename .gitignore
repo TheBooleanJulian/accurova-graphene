@@ -12,3 +12,5 @@ public/samples/*/assets/
 
 # Test output
 tests/e2e/out/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
