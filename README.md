@@ -8,6 +8,14 @@ A browser-based, layer-based graphic editor for marketing graphics built from **
 
 The full product brief is [accurova-graphene-specification.md](accurova-graphene-specification.md). This repository currently implements **Phase 1: the functional editor**. AI features (Phase 3) and Markdown import (Phase 2) are not built yet; see [docs/PROGRESS.md](docs/PROGRESS.md).
 
+## Screenshots
+
+The banner is a demo design made in the editor.
+
+![Graphene editor: icon library on the left, a demo event banner on the canvas, properties and layers on the right](docs/screenshots/editor.png)
+
+![Graphene export dialog: format and resolution options, pre-flight checks and a rendered preview](docs/screenshots/export.png)
+
 ## Run it
 
 Requires Node 22+ and a Chromium-based browser (Chrome or Edge) or Firefox.
